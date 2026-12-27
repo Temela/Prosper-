@@ -1,2 +1,7 @@
-# tchiemela
-As the British Mathematician, Clive Humby, would say, “Data is the new oil.” As such, data analysis has become a vital venture which no business can overlook.   Herein we are in the businness of exploring, analysing and stripping bare insights from data.
+# Prosper Loan Data: Working Notebook
+
+The Jupyter notebook behind my exploration of loan data from Prosper Marketplace, a peer-to-peer lending platform. It covers data cleaning, then univariate and bivariate analysis of the loans.
+
+For the summary and the exported report, see [Prosperdataset](https://github.com/Temela/Prosperdataset).
+
+**Tools:** Python, pandas, matplotlib, seaborn, Jupyter
